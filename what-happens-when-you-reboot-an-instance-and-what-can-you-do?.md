@@ -1,1 +1,1 @@
-a
+It keeps public ,private and public or any data in its instance store volumes.it wnt effect our application and also wont effect our billing
